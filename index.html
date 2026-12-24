@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FilipeSyncs — sync da pasta Filipe com filipepereira411</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/projetos.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <div>
+      <h1>FilipeSyncs</h1>
+      <p>Sincronização da pasta <strong>Filipe Pereira</strong> com o GitHub <strong>filipepereira411</strong></p>
+    </div>
+    <a class="botao" href="https://github.com/filipepereira411" target="_blank" rel="noopener">GitHub ↗</a>
+  </header>
+
+  <main class="conteudo">
+    <section class="metricas" id="metricas"></section>
+
+    <section class="caixa">
+      <h2>Repositórios sincronizados</h2>
+      <div class="filtros">
+        <input type="search" id="pesquisa" placeholder="Filtrar por nome...">
+        <button type="button" class="botao" id="so-proprios">Só filipepereira411</button>
+        <button type="button" class="botao" id="todos">Todos</button>
+      </div>
+      <div class="tabela-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repositório</th>
+              <th>Branch</th>
+              <th>Estado</th>
+              <th>Último commit</th>
+              <th>Links</th>
+            </tr>
+          </thead>
+          <tbody id="linhas"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="caixa">
+      <h2>Como sincronizar (real)</h2>
+      <p>Na pasta <code>FilipeSyncs</code>:</p>
+      <pre><code>node sync.js           # lê e actualiza js/projetos.js (sem alterar repos)
+node sync.js --pull    # git pull --ff-only nos repos do filipepereira411
+node sync.js --push    # git push origin &lt;branch&gt; nos repos do filipepereira411</code></pre>
+      <p class="nota">O site é gerado a partir do estado real das pastas. Nunca faz push sem a flag <code>--push</code>.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">FilipeSyncs · HTML + CSS + JS + Vercel · filipepereira411</footer>
+</body>
+</html>
