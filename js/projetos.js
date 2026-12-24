@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-24T20:48:35.456Z",
+  "geradoEm": "2026-12-24T20:57:17.426Z",
   "total": 6,
   "proprios": 6,
   "projetos": [
@@ -39,7 +39,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 1,
-      "ultimoCommit": "cb2fb20 2026-12-24 FilipeSyncs: sync da pasta Filipe com filipepereira411 + dashboard",
+      "ultimoCommit": "17a6a83 2026-12-24 Atualiza manifesto de sincronizacao",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -78,7 +78,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/VirusDoFilipe-not.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "c68c66c 2026-12-24 REAL/virus.exe: amigo virtual estilo BonziBuddy inofensivo com Sim/Nao",
+      "ultimoCommit": "064f1e7 2026-12-24 Galeria REAL opcional (ficheiros locais) e HOST configuravel no servidor",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/VirusDoFilipe-not",
