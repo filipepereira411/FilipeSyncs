@@ -2,9 +2,9 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-24T20:47:28.991Z",
-  "total": 5,
-  "proprios": 5,
+  "geradoEm": "2026-12-24T20:48:35.456Z",
+  "total": 6,
+  "proprios": 6,
   "projetos": [
     {
       "nome": "Filipe-On-PC",
@@ -31,6 +31,19 @@ window.FilipeSyncsDados = {
       "behind": 0,
       "github": "https://github.com/filipepereira411/filiperemoto",
       "vercel": "https://filiperemoto.vercel.app"
+    },
+    {
+      "nome": "FilipeSyncs",
+      "pasta": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira\\FilipeSyncs",
+      "branch": "main",
+      "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
+      "proprio": true,
+      "alterados": 1,
+      "ultimoCommit": "cb2fb20 2026-12-24 FilipeSyncs: sync da pasta Filipe com filipepereira411 + dashboard",
+      "ahead": 0,
+      "behind": 0,
+      "github": "https://github.com/filipepereira411/FilipeSyncs",
+      "vercel": "https://filipesyncs.vercel.app"
     },
     {
       "nome": "impressora-et-2751",
@@ -64,8 +77,8 @@ window.FilipeSyncsDados = {
       "branch": "main",
       "origin": "https://github.com/filipepereira411/VirusDoFilipe-not.git",
       "proprio": true,
-      "alterados": 3,
-      "ultimoCommit": "1481be8 2026-12-24 Separa REAL/IRREAL, porta Sim/Nao, adiciona antivirus.html + antivirus.exe",
+      "alterados": 0,
+      "ultimoCommit": "c68c66c 2026-12-24 REAL/virus.exe: amigo virtual estilo BonziBuddy inofensivo com Sim/Nao",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/VirusDoFilipe-not",
