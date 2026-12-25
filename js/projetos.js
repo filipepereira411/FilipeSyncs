@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-24T20:57:17.426Z",
+  "geradoEm": "2026-12-25T14:44:44.069Z",
   "total": 6,
   "proprios": 6,
   "projetos": [
@@ -39,7 +39,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 1,
-      "ultimoCommit": "17a6a83 2026-12-24 Atualiza manifesto de sincronizacao",
+      "ultimoCommit": "49fc34d 2026-12-24 Refresca manifesto final",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -77,8 +77,8 @@ window.FilipeSyncsDados = {
       "branch": "main",
       "origin": "https://github.com/filipepereira411/VirusDoFilipe-not.git",
       "proprio": true,
-      "alterados": 0,
-      "ultimoCommit": "064f1e7 2026-12-24 Galeria REAL opcional (ficheiros locais) e HOST configuravel no servidor",
+      "alterados": 1,
+      "ultimoCommit": "f26cfed 2026-12-25 FILIPE v3: nome Filipe, filipe.exe agregador, instalador, filipe.html (dados reais), sync /REAL, app Legitima",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/VirusDoFilipe-not",
