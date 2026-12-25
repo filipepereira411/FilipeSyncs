@@ -2,10 +2,23 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-25T14:48:18.346Z",
-  "total": 6,
-  "proprios": 6,
+  "geradoEm": "2026-12-25T14:55:21.271Z",
+  "total": 7,
+  "proprios": 7,
   "projetos": [
+    {
+      "nome": "Filipe-JCPereira",
+      "pasta": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira\\Filipe-JCPereira",
+      "branch": "master",
+      "origin": "https://github.com/filipepereira411/filipe-jcpereira.git",
+      "proprio": true,
+      "alterados": 0,
+      "ultimoCommit": "b4bdab7 2026-12-25 Sincronizar pasta para o utilizador Filipe",
+      "ahead": 0,
+      "behind": 0,
+      "github": "https://github.com/filipepereira411/Filipe-JCPereira",
+      "vercel": "https://filipe-jcpereira.vercel.app"
+    },
     {
       "nome": "Filipe-On-PC",
       "pasta": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira\\Filipe-On-PC",
@@ -38,8 +51,8 @@ window.FilipeSyncsDados = {
       "branch": "main",
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
-      "alterados": 1,
-      "ultimoCommit": "b95bd11 2026-12-25 Manifesto: FILIPE v3, filipe.exe, instalador, Legitima",
+      "alterados": 2,
+      "ultimoCommit": "3617024 2026-12-25 Atualiza manifesto (VirusDoFilipe-not limpo) e ignora .vercel",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",

@@ -48,7 +48,7 @@ function recolher() {
   }
 
   for (const entrada of entradas) {
-    if (!entrada.isDirectory() || PULAR.has(entrada.name)) continue;
+    if ((!entrada.isDirectory() && !entrada.isSymbolicLink()) || PULAR.has(entrada.name)) continue;
     const dir = path.join(RAIZ, entrada.name);
     if (!fs.existsSync(path.join(dir, ".git"))) continue;
 
