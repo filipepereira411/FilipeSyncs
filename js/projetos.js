@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-25T15:15:21.941Z",
+  "geradoEm": "2026-12-25T15:20:56.683Z",
   "total": 8,
   "proprios": 8,
   "projetos": [
@@ -52,7 +52,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "0a5c3d1 2026-12-25 Incluir Hotel-do-Filipe no sync",
+      "ultimoCommit": "afc650b 2026-12-25 Atualizar timestamp do sync",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -65,7 +65,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/Hotel-do-Filipe.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "0634a78 2026-12-17 Add second site link to README",
+      "ultimoCommit": "8f89c1e 2026-12-25 Organizar repo: desktop/, corrigir index.html e documentar",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/Hotel-do-Filipe",
