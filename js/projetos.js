@@ -2,9 +2,9 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-25T15:11:14.654Z",
-  "total": 7,
-  "proprios": 7,
+  "geradoEm": "2026-12-25T15:14:34.398Z",
+  "total": 8,
+  "proprios": 8,
   "projetos": [
     {
       "nome": "Filipe-JCPereira",
@@ -52,11 +52,24 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "d278b8d 2026-12-25 Atualizar estado dos 7 repositorios",
+      "ultimoCommit": "c11bbfb 2026-12-25 Atualizar estado dos repositorios",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
       "vercel": "https://filipesyncs.vercel.app"
+    },
+    {
+      "nome": "Hotel-do-Filipe",
+      "pasta": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira\\Hotel-do-Filipe",
+      "branch": "main",
+      "origin": "https://github.com/filipepereira411/Hotel-do-Filipe.git",
+      "proprio": true,
+      "alterados": 0,
+      "ultimoCommit": "0634a78 2026-12-17 Add second site link to README",
+      "ahead": 0,
+      "behind": 0,
+      "github": "https://github.com/filipepereira411/Hotel-do-Filipe",
+      "vercel": "https://hotel-do-filipe.vercel.app"
     },
     {
       "nome": "impressora-et-2751",
