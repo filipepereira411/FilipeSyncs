@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-25T14:55:21.271Z",
+  "geradoEm": "2026-12-25T15:06:54.802Z",
   "total": 7,
   "proprios": 7,
   "projetos": [
@@ -13,7 +13,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/filipe-jcpereira.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "b4bdab7 2026-12-25 Sincronizar pasta para o utilizador Filipe",
+      "ultimoCommit": "76a1f8a 2026-12-25 Acesso mobile por telefone sem cartao fisico; UID opcional",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/Filipe-JCPereira",
@@ -51,8 +51,8 @@ window.FilipeSyncsDados = {
       "branch": "main",
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
-      "alterados": 2,
-      "ultimoCommit": "3617024 2026-12-25 Atualiza manifesto (VirusDoFilipe-not limpo) e ignora .vercel",
+      "alterados": 1,
+      "ultimoCommit": "bfa2ff3 2026-12-25 Incluir juncoes no sync e registar Filipe-JCPereira",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
