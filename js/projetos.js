@@ -2,9 +2,9 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-25T15:20:56.683Z",
-  "total": 8,
-  "proprios": 8,
+  "geradoEm": "2026-12-26T11:16:20.407Z",
+  "total": 9,
+  "proprios": 9,
   "projetos": [
     {
       "nome": "Filipe-JCPereira",
@@ -52,7 +52,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "afc650b 2026-12-25 Atualizar timestamp do sync",
+      "ultimoCommit": "591991c 2026-12-25 Atualizar estado do Hotel-do-Filipe",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -85,6 +85,19 @@ window.FilipeSyncsDados = {
       "vercel": "https://impressora-et-2751.vercel.app"
     },
     {
+      "nome": "MapaRedeLocal",
+      "pasta": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira\\MapaRedeLocal",
+      "branch": "main",
+      "origin": "https://github.com/filipepereira411/MapaRedeLocal.git",
+      "proprio": true,
+      "alterados": 1,
+      "ultimoCommit": "d269256 2026-12-26 MapaRedeLocal: mapa de rede local com auth admin/cliente",
+      "ahead": 0,
+      "behind": 0,
+      "github": "https://github.com/filipepereira411/MapaRedeLocal",
+      "vercel": "https://maparedelocal.vercel.app"
+    },
+    {
       "nome": "pointy-bfdi",
       "pasta": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira\\pointy-bfdi",
       "branch": "main",
@@ -104,7 +117,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/VirusDoFilipe-not.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "a63d3e4 2026-12-25 Legitima: ignora .vercel",
+      "ultimoCommit": "575399e 2026-12-26 Talking John Dog (-not) integrado + filipe.exe atualizado",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/VirusDoFilipe-not",
