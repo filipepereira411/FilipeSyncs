@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-26T11:16:20.407Z",
+  "geradoEm": "2026-12-26T11:39:58.266Z",
   "total": 9,
   "proprios": 9,
   "projetos": [
@@ -52,7 +52,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "591991c 2026-12-25 Atualizar estado do Hotel-do-Filipe",
+      "ultimoCommit": "3741180 2026-12-26 Manifesto: +MapaRedeLocal e Talking John Dog",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -90,8 +90,8 @@ window.FilipeSyncsDados = {
       "branch": "main",
       "origin": "https://github.com/filipepereira411/MapaRedeLocal.git",
       "proprio": true,
-      "alterados": 1,
-      "ultimoCommit": "d269256 2026-12-26 MapaRedeLocal: mapa de rede local com auth admin/cliente",
+      "alterados": 0,
+      "ultimoCommit": "5d386db 2026-12-26 2FA em 3 canais (wa.me/email/sms) com contacto central, gateway automatico e sync ao vivo",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/MapaRedeLocal",
