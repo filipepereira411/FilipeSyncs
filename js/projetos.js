@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-26T12:01:29.248Z",
+  "geradoEm": "2026-12-26T12:16:08.525Z",
   "total": 9,
   "proprios": 9,
   "projetos": [
@@ -52,7 +52,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "46e6965 2026-12-26 Sync: MapaRedeLocal sem 2FA",
+      "ultimoCommit": "aa499ce 2026-12-26 Sync: MapaRedeLocal ponte.html",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -91,7 +91,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/MapaRedeLocal.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "bac68d2 2026-12-26 ponte.html: interruptor de controlo entre os dois users",
+      "ultimoCommit": "e7a1905 2026-12-26 Sem chamadas /api/*: corrige 404 NOT_FOUND na Vercel",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/MapaRedeLocal",
