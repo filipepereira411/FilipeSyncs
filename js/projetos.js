@@ -2,7 +2,7 @@
 window.FilipeSyncsDados = {
   "conta": "filipepereira411",
   "raiz": "C:\\Users\\JCPereira\\Desktop\\Filipe Pereira",
-  "geradoEm": "2026-12-26T11:56:25.942Z",
+  "geradoEm": "2026-12-26T12:01:29.248Z",
   "total": 9,
   "proprios": 9,
   "projetos": [
@@ -52,7 +52,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/FilipeSyncs.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "d55b873 2026-12-26 Sync: MapaRedeLocal so 3 HTML",
+      "ultimoCommit": "46e6965 2026-12-26 Sync: MapaRedeLocal sem 2FA",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/FilipeSyncs",
@@ -91,7 +91,7 @@ window.FilipeSyncsDados = {
       "origin": "https://github.com/filipepereira411/MapaRedeLocal.git",
       "proprio": true,
       "alterados": 0,
-      "ultimoCommit": "36a77a4 2026-12-26 Sem 2FA: entrada unica e rodape atualizado",
+      "ultimoCommit": "bac68d2 2026-12-26 ponte.html: interruptor de controlo entre os dois users",
       "ahead": 0,
       "behind": 0,
       "github": "https://github.com/filipepereira411/MapaRedeLocal",
